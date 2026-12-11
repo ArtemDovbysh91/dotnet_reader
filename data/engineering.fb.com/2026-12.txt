@@ -1,2 +1,3 @@
 https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/
 https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/
+https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/
