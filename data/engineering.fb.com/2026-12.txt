@@ -2,3 +2,4 @@ https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanaly
 https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/
 https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/
 https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/
+https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
